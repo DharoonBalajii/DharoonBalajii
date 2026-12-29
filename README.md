@@ -3,7 +3,9 @@
   <img width="100%" src=".github/assets/banner-light.svg" alt="Dharoon Balajii">
 </picture>
 
-I'm a computer science student at **VIT Vellore**. I build AI products, and I care most about the parts you don't see: the background jobs, databases and security that keep them fast, cheap and safe.
+Hey, I'm Dharoon. Second-year CSE student at **VIT Vellore**. I build things before fully knowing how, and learn the rest on the way.
+
+It's mostly AI stuff, but the part I care about most is the part nobody sees: background jobs, databases, and keeping strangers out.
 
 [Portfolio](https://dharoonbalajii.space) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/dharoonbalajii/) &nbsp;&nbsp; [dharoonbalajiie@gmail.com](mailto:dharoonbalajiie@gmail.com)
 
@@ -12,80 +14,77 @@ I'm a computer science student at **VIT Vellore**. I build AI products, and I ca
   <img width="100%" src=".github/assets/reel.webp" alt="Silent preview of four launch films: Sisyphus, Raksha Thunai, StemPal and LearnFlow">
 </picture>
 
-Four products, each with its own launch film. Press play on any of them. They start muted, so turn the sound on.
+Yes, my projects have launch films. Hit play, then unmute, because GitHub starts every video on silent.
 
 ## [Sisyphus](https://github.com/DharoonBalajii/Sisyphus-ai)
 
-**One request. A whole team of coding agents behind it.**
+**A group project where everyone actually does their part.**
 
 https://github.com/user-attachments/assets/63162bc2-cc6f-42c7-9ca2-21418de2fef9
 
-Describe a feature and Sisyphus plans it, then gives each part to an agent in its own copy of the project. It merges the work, runs your tests, and sends failures back to the agent that caused them. You get a finished branch, and your own working copy stays as it was.
+Ask for a feature. It makes a plan and splits the work between Claude Code, Codex, OpenCode or whatever agents you've got. Each one gets its own copy of the project, so nobody steps on anybody. Tests fail? Back it goes to whoever broke them. You just get a finished branch.
 
-- **Works with** Claude Code, Codex, OpenCode and other agents you're already signed in to
-- **Learns** which agent did which kind of work well, and sets aside skills that keep failing
-- **Built with** TypeScript, a native macOS app in Swift, and an Electron app for Mac and Windows
+Mostly TypeScript, with a Mac app in Swift and an Electron one for Mac and Windows.
 
 ## [Raksha Thunai](https://github.com/DharoonBalajii/raksha-thunai)
 
-**A women's safety app our team built. I wrote most of the code.**
+**A women's safety app. Team project, I wrote most of the code.**
 
 https://github.com/user-attachments/assets/78da0afe-a5e2-4218-81a0-ced4328e5f71
 
-You trigger it with a gesture and it starts listening to the surroundings. It understands distress in Indian languages, including mixed ones like Tanglish, then alerts guardians with your live location.
+One gesture and your phone starts listening. It picks up on distress in Indian languages, even when they're all mixed together like Tanglish, and sends your live location to the people you trust.
 
-- **Built with** Flutter for the app and TypeScript for the backend
-- **Security:** sign-in uses OTP verification, every route that reads or changes someone's data needs authentication, and requests are validated
+Flutter app, TypeScript backend. This is the one I'm not chill about: OTP sign-in, requests that get validated, and a login check on every route that touches someone's data.
 
 ## [StemPal](https://github.com/DharoonBalajii/socrates-aid-app)
 
-**The tutor that answers with a question.**
+**The tutor that won't just give you the answer.**
 
 https://github.com/user-attachments/assets/966952fe-89fd-4958-990b-8f61de6ced9c
 
-Bring a problem you're stuck on, typed or as a photo of your notebook. Socrates won't hand you the answer. It asks one thing at a time until you've solved it yourself, and your teacher sees which topics the class is stuck on.
+You're stuck, the exam is tomorrow, and it replies with a question. Then another one. Annoying, right up until you notice you solved it yourself. You can send a photo of your notebook too, and teachers get to see what the whole class is stuck on.
 
-- **Try it** at [socrates.dharoonbalajii.space](https://socrates.dharoonbalajii.space)
-- **Built with** React and TypeScript, a small Node server and PostgreSQL, hosted on my own server
+It's live, so go argue with it: [socrates.dharoonbalajii.space](https://socrates.dharoonbalajii.space). React, Node and Postgres, running on my own server.
 
 ## LearnFlow
 
-**Learn anything, one lesson at a time.**
+**For when learning one thing turns into 87 open tabs.**
 
 https://github.com/user-attachments/assets/da392aeb-4667-4f47-a1dd-5661be7f44fc
 
-Name a topic. LearnFlow plans the lessons and finds a YouTube video for each one. You can rename, reorder or remove lessons before you start, and it saves your progress on every path.
+Type what you want to learn. It plans the lessons and finds a YouTube video for each one, so you can close the other tabs. Don't like the plan? Rename stuff, move it around, throw it out. It remembers where you stopped.
 
-- **Built with** React, TypeScript, and Supabase for sign-in, Postgres and edge functions
-- **Video search** in English, Tamil, Hindi, Telugu, Spanish and French
+React, TypeScript and Supabase. It finds videos in English, Tamil, Hindi, Telugu, Spanish and French.
 
-## More projects
+## Other stuff I've built
 
 <table>
   <tr>
     <td width="140"><b><a href="https://github.com/DharoonBalajii/Gitpath">Gitpath</a></b></td>
-    <td>Understand the code you didn't write. It turns a GitHub project into lessons that run the code line by line, then quizzes you on it.</td>
+    <td>AI wrote the code, but can you explain it? Drop in a GitHub repo, step through it line by line, then get quizzed on it.</td>
   </tr>
   <tr>
     <td width="140"><b><a href="https://github.com/DharoonBalajii/thambi">Thambi</a></b></td>
-    <td>A study buddy for the Mac that sees your screen when you ask, answers out loud and points at what it explains.</td>
+    <td>A little brother for your Mac. Looks at your slide when you ask, explains it out loud, and never sighs when you ask twice.</td>
   </tr>
   <tr>
     <td width="140"><b><a href="https://github.com/DharoonBalajii/Proxy-Proof">ProxyProof</a></b></td>
-    <td>Bluetooth attendance that marks students present by itself, with a code that changes every 10 seconds.</td>
+    <td>Bluetooth attendance with a code that changes every 10 seconds. Sorry to everyone whose friend was marking them present.</td>
   </tr>
   <tr>
     <td width="140"><b><a href="https://github.com/DharoonBalajii/Watch-Party-Own-Server">Watch Party</a></b></td>
-    <td>Watch films together from different places. One person presses play and it plays for everyone.</td>
+    <td>Movie night with friends who live somewhere else. One person hits play and it plays for everyone.</td>
   </tr>
   <tr>
     <td width="140"><b><a href="https://github.com/DharoonBalajii/Bingo">People Bingo</a></b></td>
-    <td>A live icebreaker game for meet-and-greets, first played by more than 50 people at a club event.</td>
+    <td>An icebreaker that isn't painful. More than 50 people played it at a club meetup and nothing broke.</td>
   </tr>
 </table>
 
+Got an idea, a hackathon, or a bug that needs breaking? [Hit me up](mailto:dharoonbalajiie@gmail.com).
+
 <details>
-<summary>Music and film credits</summary>
+<summary>Credits, because the music isn't mine</summary>
 
 - **Raksha Thunai:** "A Kind Of Hope" by [Scott Buckley](https://www.scottbuckley.com.au), released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shortened and mixed with speech. Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 - **StemPal:** "Digital Lemonade" by Kevin MacLeod ([incompetech.com](https://incompetech.com)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shortened.
