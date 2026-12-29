@@ -28,7 +28,7 @@ TypeScript, plus Swift for the Mac app and Electron for Mac and Windows.
 
 ## [Raksha Thunai](https://github.com/DharoonBalajii/raksha-thunai)
 
-**A women's safety app. I wrote most of the code.**
+**A women's safety app.**
 
 https://github.com/user-attachments/assets/78da0afe-a5e2-4218-81a0-ced4328e5f71
 
