@@ -18,11 +18,9 @@ Hit play. Unmute too, GitHub mutes everything.
 
 ## [Sisyphus](https://github.com/DharoonBalajii/Sisyphus-ai)
 
-**A group project where everyone actually does their part.**
-
 https://github.com/user-attachments/assets/63162bc2-cc6f-42c7-9ca2-21418de2fef9
 
-Say what you want built. Claude Code, Codex, OpenCode and friends split it up, each in their own copy of the project. Break the tests and it's coming right back to you. You get a finished branch and zero group chat drama.
+Say what you want built. Claude Code, Codex, OpenCode and friends split it up, each in their own copy of the project. Break the tests and it's coming right back to you. You get a finished branch.
 
 TypeScript, plus Swift for the Mac app and Electron for Mac and Windows.
 
