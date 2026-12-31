@@ -56,13 +56,19 @@ Type a topic. It plans the lessons and finds a YouTube video for each one. Don't
 
 React, TypeScript and Supabase. Videos in English, Tamil, Hindi, Telugu, Spanish and French.
 
+## [Gitpath](https://github.com/DharoonBalajii/Gitpath)
+
+**AI wrote it, you shipped it, now explain it.**
+
+https://github.com/user-attachments/assets/e2c4f524-8d5d-468c-bddf-0a06a34b418b
+
+Give it a GitHub repo and it turns the code into a course. It walks you through line by line, and there's a tutor to bug when a line makes no sense. Then it quizzes you, so no nodding along.
+
+Next.js, TypeScript and Postgres.
+
 ## Other stuff
 
 <table>
-  <tr>
-    <td width="140"><b><a href="https://github.com/DharoonBalajii/Gitpath">Gitpath</a></b></td>
-    <td>AI wrote it, you shipped it, now explain it. Walks you through a GitHub repo line by line, then quizzes you.</td>
-  </tr>
   <tr>
     <td width="140"><b><a href="https://github.com/DharoonBalajii/thambi">Thambi</a></b></td>
     <td>A little brother for your Mac. Looks at your slide, explains it out loud, never sighs when you ask twice.</td>
@@ -89,7 +95,8 @@ Got an idea or a hackathon? [Come say hi](mailto:hello@dharoonbalajii.space).
 - **Raksha Thunai:** "A Kind Of Hope" by [Scott Buckley](https://www.scottbuckley.com.au), released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shortened and mixed with speech. Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 - **StemPal:** "Digital Lemonade" by Kevin MacLeod ([incompetech.com](https://incompetech.com)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shortened.
 - **LearnFlow:** RetroVision, "Puzzle" [NCS Release]. Music provided by NoCopyrightSounds. [Free download and stream](https://ncs.io/puzzle).
-- Voices in Raksha Thunai, StemPal and LearnFlow were made with ElevenLabs.
+- **Gitpath:** Sam Ourt, AKIAL & Srikar, "Escape" [NCS Release]. Music provided by NoCopyrightSounds. [Free download and stream](https://ncs.io/soescape).
+- Voices in Raksha Thunai, StemPal, LearnFlow and Gitpath were made with ElevenLabs.
 
 </details>
 
