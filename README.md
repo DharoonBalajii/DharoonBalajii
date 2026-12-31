@@ -11,7 +11,7 @@ Mostly AI stuff, plus the backend bits nobody ever sees. Those are secretly my f
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset=".github/assets/reel-still.webp">
-  <img width="100%" src=".github/assets/reel.webp" alt="Silent preview of four launch films: Sisyphus, Raksha Thunai, StemPal and LearnFlow">
+  <img width="100%" src=".github/assets/reel.webp" alt="Silent preview of five launch films: Sisyphus, Raksha Thunai, Gitpath, StemPal and LearnFlow">
 </picture>
 
 Hit play. Unmute too, GitHub mutes everything.
@@ -36,6 +36,16 @@ One gesture and your phone starts listening. It picks up on distress in Indian l
 
 Flutter and TypeScript. Also the one thing here I don't joke about: OTP sign-in, validated requests, and a login check on every route that touches someone's data.
 
+## [Gitpath](https://github.com/DharoonBalajii/Gitpath)
+
+**AI wrote it, you shipped it, now explain it.**
+
+https://github.com/user-attachments/assets/e2c4f524-8d5d-468c-bddf-0a06a34b418b
+
+Give it a GitHub repo and it turns the code into a course. It walks you through line by line, and there's a tutor to bug when a line makes no sense. Then it quizzes you, so no nodding along.
+
+Next.js, TypeScript and Postgres.
+
 ## [StemPal](https://github.com/DharoonBalajii/socrates-aid-app)
 
 **The tutor that won't just give you the answer.**
@@ -55,16 +65,6 @@ https://github.com/user-attachments/assets/da392aeb-4667-4f47-a1dd-5661be7f44fc
 Type a topic. It plans the lessons and finds a YouTube video for each one. Don't like the plan? Move stuff around, bin the rest. It remembers where you stopped, even if you don't.
 
 React, TypeScript and Supabase. Videos in English, Tamil, Hindi, Telugu, Spanish and French.
-
-## [Gitpath](https://github.com/DharoonBalajii/Gitpath)
-
-**AI wrote it, you shipped it, now explain it.**
-
-https://github.com/user-attachments/assets/e2c4f524-8d5d-468c-bddf-0a06a34b418b
-
-Give it a GitHub repo and it turns the code into a course. It walks you through line by line, and there's a tutor to bug when a line makes no sense. Then it quizzes you, so no nodding along.
-
-Next.js, TypeScript and Postgres.
 
 ## Other stuff
 
@@ -93,10 +93,10 @@ Got an idea or a hackathon? [Come say hi](mailto:hello@dharoonbalajii.space).
 <summary>Music credits (not my music, sadly)</summary>
 
 - **Raksha Thunai:** "A Kind Of Hope" by [Scott Buckley](https://www.scottbuckley.com.au), released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shortened and mixed with speech. Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
+- **Gitpath:** Sam Ourt, AKIAL & Srikar, "Escape" [NCS Release]. Music provided by NoCopyrightSounds. [Free download and stream](https://ncs.io/soescape).
 - **StemPal:** "Digital Lemonade" by Kevin MacLeod ([incompetech.com](https://incompetech.com)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shortened.
 - **LearnFlow:** RetroVision, "Puzzle" [NCS Release]. Music provided by NoCopyrightSounds. [Free download and stream](https://ncs.io/puzzle).
-- **Gitpath:** Sam Ourt, AKIAL & Srikar, "Escape" [NCS Release]. Music provided by NoCopyrightSounds. [Free download and stream](https://ncs.io/soescape).
-- Voices in Raksha Thunai, StemPal, LearnFlow and Gitpath were made with ElevenLabs.
+- Voices in Raksha Thunai, Gitpath, StemPal and LearnFlow were made with ElevenLabs.
 
 </details>
 
